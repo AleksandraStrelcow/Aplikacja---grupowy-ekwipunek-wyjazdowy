@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="title description">
+  <title id="title">01 — Okładka i kolory systemu projektowego</title>
+  <desc id="description">Porównanie dwóch palet, wybór opcji 2 oraz role kolorów w interfejsie.</desc>
+  <rect width="1200" height="840" fill="#F7F7F4"/>
+  <rect width="1200" height="164" fill="#4F345A"/>
+  <text x="64" y="52" fill="#C9F299" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="2">SYSTEM PROJEKTOWY · 01 / 04</text>
+  <text x="64" y="104" fill="#FFFFFF" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="36" font-weight="700">Wspólny ekwipunek, spokojna głowa</text>
+  <text x="64" y="137" fill="#F1ECF3" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16">Kierunek wizualny dla koordynacji grupowych wyjazdów</text>
+
+  <text x="64" y="209" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="23" font-weight="700">Wybór palety</text>
+  <rect x="64" y="228" width="520" height="160" rx="16" fill="#FFFFFF" stroke="#E5E1E7" stroke-width="1.5"/>
+  <text x="88" y="260" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="700">Opcja 1 · świeża i energetyczna</text>
+  <text x="88" y="284" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">Zieleń, jasna limonka i mocny czerwony akcent</text>
+  <rect x="88" y="303" width="88" height="48" rx="8" fill="#B7DABB"/>
+  <rect x="184" y="303" width="88" height="48" rx="8" fill="#F8FCAC"/>
+  <rect x="280" y="303" width="88" height="48" rx="8" fill="#4A1414"/>
+  <rect x="376" y="303" width="88" height="48" rx="8" fill="#C94E4E"/>
+  <text x="88" y="372" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12">#B7DABB</text>
+  <text x="184" y="372" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12">#F8FCAC</text>
+  <text x="280" y="372" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12">#4A1414</text>
+  <text x="376" y="372" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12">#C94E4E</text>
+
+  <rect x="616" y="228" width="520" height="160" rx="16" fill="#FFFFFF" stroke="#4F345A" stroke-width="2.5"/>
+  <rect x="968" y="244" width="144" height="28" rx="14" fill="#C9F299"/>
+  <text x="1040" y="263" text-anchor="middle" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">WYBRANA</text>
+  <text x="640" y="260" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="700">Opcja 2 · naturalna i czytelna</text>
+  <text x="640" y="284" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">Śliwka dla hierarchii, szałwia i limonka jako akcenty</text>
+  <rect x="640" y="303" width="80" height="48" rx="8" fill="#4F345A"/>
+  <rect x="728" y="303" width="80" height="48" rx="8" fill="#5D4E6D"/>
+  <rect x="816" y="303" width="80" height="48" rx="8" fill="#8FA998"/>
+  <rect x="904" y="303" width="80" height="48" rx="8" fill="#9CBFA7"/>
+  <rect x="992" y="303" width="80" height="48" rx="8" fill="#C9F299"/>
+  <text x="640" y="372" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12">#4F345A</text>
+  <text x="728" y="372" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12">#5D4E6D</text>
+  <text x="816" y="372" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12">#8FA998</text>
+  <text x="904" y="372" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12">#9CBFA7</text>
+  <text x="992" y="372" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12">#C9F299</text>
+
+  <text x="64" y="437" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="23" font-weight="700">Próbniki HEX i role w interfejsie</text>
+  <g font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+    <rect x="64" y="458" width="252" height="136" rx="14" fill="#4F345A"/>
+    <text x="84" y="489" fill="#C9F299" font-size="13" font-weight="700">AKCJA / PRIMARY</text>
+    <text x="84" y="532" fill="#FFFFFF" font-size="24" font-weight="700">#4F345A</text>
+    <text x="84" y="565" fill="#FFFFFF" font-size="14">CTA, linki, nagłówki</text>
+
+    <rect x="334" y="458" width="252" height="136" rx="14" fill="#FFFFFF" stroke="#E5E1E7" stroke-width="1.5"/>
+    <text x="354" y="489" fill="#5D4E6D" font-size="13" font-weight="700">TŁO / POWIERZCHNIA</text>
+    <text x="354" y="532" fill="#1F2937" font-size="24" font-weight="700">#FFFFFF</text>
+    <text x="354" y="565" fill="#4B5563" font-size="14">Czytelne pole treści</text>
+
+    <rect x="604" y="458" width="252" height="136" rx="14" fill="#F7F7F4" stroke="#E5E1E7" stroke-width="1.5"/>
+    <rect x="620" y="474" width="44" height="44" rx="10" fill="#9CBFA7"/>
+    <text x="676" y="489" fill="#5D4E6D" font-size="13" font-weight="700">KARTA / STATUS</text>
+    <text x="620" y="548" fill="#1F2937" font-size="20" font-weight="700">#9CBFA7</text>
+    <text x="620" y="573" fill="#4B5563" font-size="13">Mint, tekst ciemny</text>
+
+    <rect x="874" y="458" width="262" height="136" rx="14" fill="#C9F299"/>
+    <text x="894" y="489" fill="#1F2937" font-size="13" font-weight="700">AKCENT / WYBÓR</text>
+    <text x="894" y="532" fill="#1F2937" font-size="24" font-weight="700">#C9F299</text>
+    <text x="894" y="565" fill="#1F2937" font-size="14">Wskaźnik, nie tekst na bieli</text>
+  </g>
+
+  <rect x="64" y="620" width="1072" height="112" rx="14" fill="#FFFFFF" stroke="#E5E1E7"/>
+  <text x="88" y="654" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700">Statusy: kolor to tylko jedna wskazówka</text>
+  <rect x="88" y="672" width="206" height="38" rx="19" fill="#9CBFA7"/>
+  <text x="191" y="696" text-anchor="middle" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">✓  Spakowane</text>
+  <rect x="310" y="672" width="206" height="38" rx="19" fill="#8FA998"/>
+  <text x="413" y="696" text-anchor="middle" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">●  Przypisane</text>
+  <rect x="532" y="672" width="206" height="38" rx="19" fill="#FFFFFF" stroke="#4F345A" stroke-width="1.5"/>
+  <text x="635" y="696" text-anchor="middle" fill="#4F345A" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">!  Brakuje</text>
+  <text x="766" y="696" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">Etykieta i ikona zawsze towarzyszą kolorowi.</text>
+  <text x="64" y="798" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">01 / 04 · DESIGN SYSTEM</text>
+  <text x="1136" y="798" text-anchor="end" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">OUTDOOR · KOORDYNACJA · CZYTELNOŚĆ</text>
+</svg>

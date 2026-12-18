@@ -22,3 +22,16 @@ Pełna analiza czterech etapów znajduje się w [docs/v2-po-PIVOT/](./v2-po-PIVO
 4. **Feasibility** — [stack, zasoby i GTM](./v2-po-PIVOT/04-feasibility/feasibility-audit.md)
 
 **Werdykt V2:** GO na ograniczoną walidację problemu i płatny pilot; nie na pełną budowę. Packr już oferuje pogodę, współdzielenie i wspólne przedmioty, więc powodzenie zależy od potwierdzenia odrębnej potrzeby profesjonalnych organizatorów.
+
+## Architektura i design
+
+Dokumentacja proponowanej architektury technicznej, systemu projektowego i podglądów UI znajduje się w katalogu [architektura-i-design/](./architektura-i-design/).
+
+Plansze systemu projektowego — w kolejności:
+
+1. [Okładka i kolory](./architektura-i-design/design-system/01-overview-and-colors.svg)
+2. [Typografia i odstępy](./architektura-i-design/design-system/02-typography-and-spacing.svg)
+3. [Komponenty UI](./architektura-i-design/design-system/03-components-ui.svg)
+4. [Przykładowy ekran wyjazdu](./architektura-i-design/design-system/04-screen-example.svg)
+
+[System projektowy](./architektura-i-design/design-system/design-system.md) opisuje zasady, a [design-system-preview.svg](./architektura-i-design/design-system/design-system-preview.svg) zostaje jako szybki skrót wizualny.

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="title description">
+  <title id="title">02 — Typografia i odstępy</title>
+  <desc id="description">Skala typograficzna Inter, przykłady wag i liczb, siatka odstępów 4 i 8 pikseli oraz promienie zaokrągleń.</desc>
+  <rect width="1200" height="840" fill="#F7F7F4"/>
+  <rect width="1200" height="132" fill="#4F345A"/>
+  <text x="64" y="48" fill="#C9F299" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="2">SYSTEM PROJEKTOWY · 02 / 04</text>
+  <text x="64" y="96" fill="#FFFFFF" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="34" font-weight="700">Typografia i rytm przestrzeni</text>
+
+  <rect x="64" y="164" width="650" height="514" rx="18" fill="#FFFFFF" stroke="#E5E1E7" stroke-width="1.5"/>
+  <text x="92" y="204" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700">Skala typograficzna · Inter / system sans</text>
+  <text x="92" y="244" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">ETYKIETA · 12 / 16 · 500</text>
+  <text x="92" y="274" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="500">STATUS WYJAZDU</text>
+  <line x1="92" y1="291" x2="686" y2="291" stroke="#E5E1E7"/>
+
+  <text x="92" y="323" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">POMOCNICZY · 14 / 20 · 400</text>
+  <text x="92" y="351" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="400">12–14 czerwca · Bieszczady · 8 uczestników</text>
+  <line x1="92" y1="369" x2="686" y2="369" stroke="#E5E1E7"/>
+
+  <text x="92" y="402" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">TREŚĆ · 16 / 24 · 400</text>
+  <text x="92" y="432" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="400">Apteczka grupowa · przypisana do Marty</text>
+  <line x1="92" y1="450" x2="686" y2="450" stroke="#E5E1E7"/>
+
+  <text x="92" y="484" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">NAGŁÓWEK KARTY · 20 / 28 · 600</text>
+  <text x="92" y="514" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="600">Weekendowy trekking</text>
+  <line x1="92" y1="532" x2="686" y2="532" stroke="#E5E1E7"/>
+
+  <text x="92" y="566" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">TYTUŁ WIDOKU · 32 / 40 · 700</text>
+  <text x="92" y="607" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="32" font-weight="700">Gotowość grupy</text>
+  <line x1="92" y1="625" x2="686" y2="625" stroke="#E5E1E7"/>
+  <text x="92" y="654" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14">Skala jest responsywna; pomocniczy tekst nie schodzi poniżej 14 px.</text>
+
+  <rect x="736" y="164" width="400" height="298" rx="18" fill="#FFFFFF" stroke="#E5E1E7" stroke-width="1.5"/>
+  <text x="764" y="204" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700">Wagi i liczby</text>
+  <text x="764" y="252" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="400">400 · Regular</text>
+  <text x="764" y="292" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="500">500 · Medium</text>
+  <text x="764" y="332" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="600">600 · Semibold</text>
+  <text x="764" y="372" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="700">700 · Bold</text>
+  <rect x="764" y="394" width="344" height="44" rx="10" fill="#F7F7F4"/>
+  <text x="782" y="423" fill="#4F345A" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700">08 / 12</text>
+  <text x="1088" y="421" text-anchor="end" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">spakowane</text>
+
+  <rect x="736" y="482" width="400" height="196" rx="18" fill="#FFFFFF" stroke="#E5E1E7" stroke-width="1.5"/>
+  <text x="764" y="522" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700">Zaokrąglenia</text>
+  <rect x="764" y="544" width="72" height="54" rx="4" fill="#4F345A"/>
+  <rect x="850" y="544" width="72" height="54" rx="8" fill="#5D4E6D"/>
+  <rect x="936" y="544" width="72" height="54" rx="12" fill="#8FA998"/>
+  <rect x="1022" y="544" width="86" height="54" rx="16" fill="#9CBFA7"/>
+  <text x="800" y="622" text-anchor="middle" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">4</text>
+  <text x="886" y="622" text-anchor="middle" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">8</text>
+  <text x="972" y="622" text-anchor="middle" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">12</text>
+  <text x="1065" y="622" text-anchor="middle" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">16 px</text>
+  <text x="764" y="654" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">Kontrolki 8–12 · karty 12–16</text>
+
+  <rect x="64" y="700" width="1072" height="94" rx="16" fill="#FFFFFF" stroke="#E5E1E7"/>
+  <text x="88" y="734" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700">Siatka odstępów · jednostki 4 px, bazowe kroki 4 / 8 px</text>
+  <g font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#4B5563">
+    <text x="88" y="771">4</text><rect x="110" y="755" width="8" height="16" rx="3" fill="#4F345A"/>
+    <text x="146" y="771">8</text><rect x="168" y="755" width="16" height="16" rx="3" fill="#5D4E6D"/>
+    <text x="212" y="771">12</text><rect x="242" y="755" width="24" height="16" rx="3" fill="#8FA998"/>
+    <text x="294" y="771">16</text><rect x="324" y="755" width="32" height="16" rx="3" fill="#9CBFA7"/>
+    <text x="384" y="771">24</text><rect x="414" y="755" width="48" height="16" rx="3" fill="#C9F299"/>
+    <text x="490" y="771">32</text><rect x="520" y="755" width="64" height="16" rx="3" fill="#4F345A"/>
+    <text x="608" y="771">40</text><rect x="638" y="755" width="80" height="16" rx="3" fill="#5D4E6D"/>
+    <text x="742" y="771">48</text><rect x="772" y="755" width="96" height="16" rx="3" fill="#8FA998"/>
+    <text x="904" y="756" fill="#5D4E6D">Padding kontrolki 12–16</text>
+    <text x="904" y="774" fill="#5D4E6D">karty 16–24 · sekcje 24–32 px</text>
+  </g>
+  <text x="64" y="824" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">02 / 04 · DESIGN SYSTEM</text>
+  <text x="1136" y="824" text-anchor="end" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">RÓWNY RYTM · CZYTELNA HIERARCHIA</text>
+</svg>

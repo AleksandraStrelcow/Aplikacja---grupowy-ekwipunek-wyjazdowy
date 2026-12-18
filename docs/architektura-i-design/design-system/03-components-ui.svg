@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="title description">
+  <title id="title">03 — Komponenty interfejsu</title>
+  <desc id="description">Przykładowe przyciski, statusy, input, dialog potwierdzenia oraz wiersz checklisty wyposażenia.</desc>
+  <rect width="1200" height="840" fill="#F7F7F4"/>
+  <rect width="1200" height="132" fill="#4F345A"/>
+  <text x="64" y="48" fill="#C9F299" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="2">SYSTEM PROJEKTOWY · 03 / 04</text>
+  <text x="64" y="96" fill="#FFFFFF" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="34" font-weight="700">Komponenty, które prowadzą do działania</text>
+
+  <rect x="64" y="164" width="520" height="252" rx="18" fill="#FFFFFF" stroke="#E5E1E7" stroke-width="1.5"/>
+  <text x="92" y="204" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700">Przyciski</text>
+  <text x="92" y="234" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">Jeden Primary na widok · cele dotykowe min. 44 px</text>
+  <rect x="92" y="258" width="190" height="50" rx="10" fill="#4F345A"/>
+  <text x="187" y="289" text-anchor="middle" fill="#FFFFFF" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">+  Dodaj sprzęt</text>
+  <rect x="300" y="258" width="190" height="50" rx="10" fill="#FFFFFF" stroke="#4F345A" stroke-width="1.5"/>
+  <text x="395" y="289" text-anchor="middle" fill="#4F345A" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Edytuj listę</text>
+  <rect x="92" y="330" width="190" height="50" rx="10" fill="#FFFFFF" stroke="#4F345A" stroke-width="1.5"/>
+  <text x="187" y="361" text-anchor="middle" fill="#4F345A" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">!  Usuń wyjazd</text>
+  <rect x="300" y="330" width="190" height="50" rx="10" fill="#F7F7F4"/>
+  <text x="395" y="361" text-anchor="middle" fill="#8A8790" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Zapisywanie…</text>
+  <rect x="294" y="252" width="202" height="62" rx="14" fill="none" stroke="#C9F299" stroke-width="3"/>
+
+  <rect x="604" y="164" width="532" height="252" rx="18" fill="#FFFFFF" stroke="#E5E1E7" stroke-width="1.5"/>
+  <text x="632" y="204" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700">Statusy · tekst + ikona + kolor</text>
+  <rect x="632" y="232" width="220" height="44" rx="22" fill="#9CBFA7"/>
+  <text x="742" y="260" text-anchor="middle" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">✓  Spakowane</text>
+  <rect x="872" y="232" width="220" height="44" rx="22" fill="#8FA998"/>
+  <text x="982" y="260" text-anchor="middle" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">●  Przypisane</text>
+  <rect x="632" y="292" width="220" height="44" rx="22" fill="#FFFFFF" stroke="#4F345A" stroke-width="1.5"/>
+  <text x="742" y="320" text-anchor="middle" fill="#4F345A" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">!  Brakuje</text>
+  <text x="632" y="372" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">Nie używaj samego koloru do przekazywania znaczenia.</text>
+  <text x="632" y="393" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">„Problem” to osobny stan, nie synonim „Brakuje”.</text>
+
+  <rect x="64" y="438" width="520" height="192" rx="18" fill="#FFFFFF" stroke="#E5E1E7" stroke-width="1.5"/>
+  <text x="92" y="478" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700">Pole formularza</text>
+  <text x="92" y="509" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Nazwa pozycji</text>
+  <rect x="92" y="520" width="464" height="50" rx="10" fill="#FFFFFF" stroke="#4F345A" stroke-width="2"/>
+  <text x="108" y="552" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16">Palnik turystyczny</text>
+  <text x="92" y="601" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">Etykieta widoczna · focus wyraźny · placeholder nie zastępuje labela</text>
+
+  <rect x="604" y="438" width="532" height="192" rx="18" fill="#FFFFFF" stroke="#E5E1E7" stroke-width="1.5"/>
+  <text x="632" y="478" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700">Dialog / modal</text>
+  <rect x="632" y="494" width="476" height="116" rx="14" fill="#F7F7F4" stroke="#E5E1E7"/>
+  <text x="652" y="522" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700">Usunąć pozycję z listy?</text>
+  <text x="652" y="545" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">Tej czynności nie można cofnąć.</text>
+  <rect x="652" y="559" width="126" height="36" rx="8" fill="#FFFFFF" stroke="#4F345A"/>
+  <text x="715" y="583" text-anchor="middle" fill="#4F345A" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Anuluj</text>
+  <rect x="792" y="559" width="144" height="36" rx="8" fill="#FFFFFF" stroke="#4F345A" stroke-width="1.5"/>
+  <text x="864" y="583" text-anchor="middle" fill="#4F345A" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">!  Usuń pozycję</text>
+
+  <rect x="64" y="652" width="1072" height="142" rx="18" fill="#FFFFFF" stroke="#E5E1E7" stroke-width="1.5"/>
+  <text x="92" y="690" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700">Wiersz checklisty · nazwa, odpowiedzialność i stan na pierwszy rzut oka</text>
+  <line x1="92" y1="708" x2="1108" y2="708" stroke="#E5E1E7"/>
+  <circle cx="112" cy="750" r="15" fill="#9CBFA7"/>
+  <path d="M105 750l5 5 10-11" fill="none" stroke="#1F2937" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="144" y="746" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="600">Apteczka grupowa</text>
+  <text x="144" y="770" fill="#4B5563" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">1 szt. · przypisano Marcie</text>
+  <rect x="838" y="730" width="174" height="40" rx="20" fill="#9CBFA7"/>
+  <text x="925" y="756" text-anchor="middle" fill="#1F2937" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">✓  Spakowane</text>
+  <text x="1036" y="755" fill="#4F345A" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Zmień</text>
+
+  <text x="64" y="824" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">03 / 04 · DESIGN SYSTEM</text>
+  <text x="1136" y="824" text-anchor="end" fill="#5D4E6D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13">TAILWIND · SHADCN/UI · LUCIDE</text>
+</svg>
